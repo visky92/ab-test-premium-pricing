@@ -119,9 +119,10 @@
 
 ```
 ├── README.md                          — этот файл
-├── notebook.ipynb                     — полный код анализа
-├── AB_test_premium_pricing_report.md  — развёрнутый текстовый отчёт
+├── notebook/
+│   └── ab_test_premium_pricing.ipynb  — полный код анализа
+├── images/                            — графики из ноутбука
 └── data/                              — исходные csv (users × 3, transactions × 3)
 ```
 
-📓 [Ссылка на ноутбук] · 📄 [Ссылка на полный отчёт]
+📓 [Открыть ноутбук с полным кодом анализа](notebook/ab_test_premium_pricing.ipynb)
