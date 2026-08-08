@@ -87,9 +87,11 @@
 | ARPU | 268.9 | 278.1 | 277.7 |
 | ARPPU | 11 701.8 | 9 211.9 | 8 835.3 |
 
-**[Место для графика 1: boxplot распределения цены premium_no_trial по группам]**
-**[Место для графика 2: гистограмма days_since_joined с границей окна 30 дней]**
-**[Место для графика 3: сравнение Conversion / ARPU / ARPPU с доверительными интервалами]**
+![Распределение цены premium_no_trial по группам](images/premium_price_boxplot.png)
+
+![Распределение days_since_joined и граница окна 30 дней](images/days_since_joined_hist.png)
+
+![Сравнение Conversion / ARPU / ARPPU по группам](images/metrics_comparison.png)
 
 ## Статистическая значимость
 
